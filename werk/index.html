@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Aanmelden via je werkgever | Mijnbudgetkompas</title>
+<meta name="description" content="Je werkgever biedt Mijnbudgetkompas aan. Meld je aan met de bedrijfscode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--inkt:#0F3B3A;--inkt2:#1d5452;--zacht:#4F6664;--lijn:#D5DDD9;--bg:#F3F5F3;--wit:#fff;--goud:#D9A441;--groen:#2f8f6f;--fout:#B42318}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--inkt);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--inkt2)}
+header{background:var(--inkt)}
+header .in{max-width:760px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700}
+header a.login{color:#fff;opacity:.85;font-size:15px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+.intro{font-size:18px;color:var(--zacht);margin:0 0 24px}
+.kaart{background:var(--wit);border:1px solid var(--lijn);border-radius:16px;padding:22px;margin:0 0 20px}
+.kaart h2{font-size:18px;margin:0 0 8px}
+.kaart ul{margin:0;padding-left:20px;color:var(--zacht);font-size:16px}
+.privacy{border-color:var(--groen);background:#F1F9F5}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 4px}
+input[type=text],input[type=email],input[type=password]{width:100%;font:inherit;padding:12px 12px;border:1.5px solid var(--lijn);border-radius:10px;background:#fff;color:var(--inkt)}
+input:focus{outline:0;border-color:var(--inkt2)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px;color:var(--zacht);margin-top:16px}
+.check input{margin-top:5px;flex:none;width:18px;height:18px}
+button{margin-top:18px;width:100%;font:inherit;font-weight:700;font-size:18px;padding:14px;border:0;border-radius:12px;background:var(--goud);color:var(--inkt);cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+.hint{font-size:13.5px;color:var(--zacht);margin-top:4px}
+.bedrijf{font-weight:700;color:var(--groen);font-size:15px;margin-top:4px;min-height:1.2em}
+.fout{color:var(--fout);font-weight:600;margin-top:12px;font-size:15px}
+.klaar{display:none;text-align:center}
+.klaar h2{font-size:24px;margin:0 0 8px}
+footer{max-width:760px;margin:0 auto;padding:0 20px 32px;font-size:13px;color:var(--zacht)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="logo" href="https://mijnbudgetkompas.nl/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1d5452" stroke="#fff" stroke-opacity=".25"/><path d="M16 5l4 11-4 11-4-11z" fill="#D9A441"/><circle cx="16" cy="16" r="2" fill="#fff"/></svg>Mijnbudgetkompas</a>
+  <a class="login" href="https://mijnbudgetkompas.nl/inloggen">Inloggen</a>
+</div></header>
+
+<main>
+  <div id="formulierBlok">
+    <h1>Je werkgever biedt Mijnbudgetkompas aan.</h1>
+    <p class="intro">Zie waar je geld naartoe gaat en krijg bespaartips die echt iets opleveren. Voor jou is het gratis, je werkgever betaalt.</p>
+
+    <div class="kaart privacy">
+      <h2>Wat ziet je werkgever?</h2>
+      <ul>
+        <li>Alleen dat je meedoet: je naam, je e-mailadres en wanneer je voor het laatst actief was.</li>
+        <li>Je werkgever ziet nooit je inkomsten, uitgaven, budget of bespaartips.</li>
+        <li>Zo kan je werkgever het account beëindigen als je uit dienst gaat.</li>
+      </ul>
+    </div>
+
+    <form class="kaart" id="form" novalidate>
+      <label for="code">Bedrijfscode</label>
+      <input type="text" id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Bijvoorbeeld ACME2026">
+      <div class="bedrijf" id="bedrijf"></div>
+
+      <label for="naam">Je naam</label>
+      <input type="text" id="naam" autocomplete="name">
+
+      <label for="email">E-mailadres</label>
+      <input type="email" id="email" autocomplete="email">
+
+      <label for="ww">Kies een wachtwoord</label>
+      <input type="password" id="ww" autocomplete="new-password">
+      <div class="hint">Minimaal 8 tekens.</div>
+
+      <label class="check"><input type="checkbox" id="akkoord"><span>Ik ga ermee akkoord dat mijn werkgever mijn naam, e-mailadres en laatste activiteit ziet (zie hierboven). Ik heb de <a href="https://mijnbudgetkompas.nl/privacyverklaring" target="_blank" rel="noopener">privacyverklaring</a> gelezen.</span></label>
+
+      <button type="submit" id="knop">Account aanmaken</button>
+      <div class="fout" id="fout" role="alert"></div>
+    </form>
+  </div>
+
+  <div class="kaart klaar" id="klaar">
+    <h2>Bijna klaar: bevestig je e-mail</h2>
+    <p>We hebben een mail gestuurd naar <b id="mailAdres"></b>. Klik op de link in die mail. Daarna log je in op <a href="https://mijnbudgetkompas.nl/inloggen">mijnbudgetkompas.nl</a>, of in de app.</p>
+    <p class="hint">Geen mail? Kijk ook in je spam.</p>
+  </div>
+</main>
+<footer>© Mijnbudgetkompas · KvK 42028077 · Algemene informatie, geen persoonlijk financieel advies.</footer>
+
+<script>
+(function(){
+  var URL_ = "https://jtdopknfthvegpjmnlnu.supabase.co";
+  var KEY = "sb_publishable_sCjsjXZZWM_j0LDLY0Dmkw_RToKWTHQ";
+  var $ = function(id){ return document.getElementById(id); };
+  var params = new URLSearchParams(location.search);
+  var geldigBedrijf = null;
+
+  if (params.get("code")) { $("code").value = params.get("code").trim(); }
+
+  function headers(){ return {"apikey":KEY,"Authorization":"Bearer "+KEY,"Content-Type":"application/json"}; }
+
+  function controleer(){
+    var c = $("code").value.trim();
+    geldigBedrijf = null; $("bedrijf").textContent = "";
+    if (c.length < 4) return Promise.resolve(null);
+    return fetch(URL_+"/rest/v1/rpc/controleer_bedrijfscode",{method:"POST",headers:headers(),body:JSON.stringify({p_code:c})})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(naam){
+        if (c !== $("code").value.trim()) return null;
+        if (naam) { geldigBedrijf = naam; $("bedrijf").textContent = "✓ " + naam; }
+        else { $("bedrijf").textContent = ""; }
+        return naam;
+      }).catch(function(){ return null; });
+  }
+  var t; $("code").addEventListener("input", function(){ clearTimeout(t); t = setTimeout(controleer, 400); });
+  if ($("code").value) controleer();
+
+  $("form").addEventListener("submit", function(e){
+    e.preventDefault();
+    var fout = $("fout"); fout.textContent = "";
+    var code = $("code").value.trim(), naam = $("naam").value.trim(), email = $("email").value.trim(), ww = $("ww").value;
+    if (!code) { fout.textContent = "Vul de bedrijfscode in die je van je werkgever kreeg."; return; }
+    if (!naam) { fout.textContent = "Vul je naam in."; return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { fout.textContent = "Vul een geldig e-mailadres in."; return; }
+    if (ww.length < 8) { fout.textContent = "Je wachtwoord moet minimaal 8 tekens hebben."; return; }
+    if (!$("akkoord").checked) { fout.textContent = "Vink aan dat je akkoord gaat om verder te gaan."; return; }
+    $("knop").disabled = true; $("knop").textContent = "Bezig...";
+    controleer().then(function(bedrijf){
+      if (!bedrijf) { throw new Error("code"); }
+      var data = {bedrijfscode: code, full_name: naam};
+      ["utm_source","utm_medium","utm_campaign","gclid","msclkid"].forEach(function(k){ if (params.get(k)) data[k] = params.get(k); });
+      return fetch(URL_+"/auth/v1/signup",{method:"POST",headers:headers(),body:JSON.stringify({email:email,password:ww,data:data})});
+    }).then(function(r){
+      return r.json().then(function(j){ return {ok:r.ok, j:j}; });
+    }).then(function(res){
+      if (!res.ok) { throw new Error(res.j && (res.j.msg || res.j.error_description || res.j.message) || "fout"); }
+      $("mailAdres").textContent = email;
+      $("formulierBlok").style.display = "none";
+      $("klaar").style.display = "block";
+      window.scrollTo(0,0);
+    }).catch(function(err){
+      var m = String(err && err.message || "");
+      if (m === "code") fout.textContent = "Deze bedrijfscode kennen we niet. Controleer de code of vraag je werkgever.";
+      else if (/password/i.test(m)) fout.textContent = "Dit wachtwoord is niet sterk genoeg. Kies een langer of ander wachtwoord.";
+      else if (/rate|seconds|limit/i.test(m)) fout.textContent = "Even geduld, probeer het over een minuut opnieuw.";
+      else fout.textContent = "Het aanmaken is niet gelukt. Probeer het opnieuw of mail nathan@mijnbudgetkompas.nl.";
+      $("knop").disabled = false; $("knop").textContent = "Account aanmaken";
+    });
+  });
+})();
+</script>
+</body>
+</html>
