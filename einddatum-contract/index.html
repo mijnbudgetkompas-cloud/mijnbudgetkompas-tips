@@ -171,6 +171,7 @@ td:not(:first-child){white-space:nowrap}
 </tbody></table></div>
 <h2>Waarom zes weken van tevoren?</h2>
 <p>Je hebt tijd nodig om te vergelijken, en bij veel contracten geldt een opzegtermijn van een maand. Begin je zes weken vooraf, dan heb je twee weken om rustig te kiezen.</p>
+<p>Bij energie beginnen we acht weken vooraf. De Consumentenbond raadt aan om vanaf twee maanden voor het einde te vergelijken.</p>
 <p>Je internet- of mobiele aanbieder moet je zelf ook laten weten dat je contract afloopt. Kijk dus goed naar post en mail in de laatste drie maanden.</p>
 <h2>Moet je zelf opzeggen als je overstapt?</h2>
 <p><strong>Energie en internet:</strong> meestal niet. Je nieuwe aanbieder regelt de overstap. Kies wel een startdatum die aansluit op je einddatum.</p>
@@ -184,7 +185,7 @@ td:not(:first-child){white-space:nowrap}
 <div class="actie"><strong>Begin vandaag</strong><p>Zoek één einddatum op en vul hem hierboven in. Begin bij het contract waar je het meeste voor betaalt.</p></div>
 </article>
 <h2 style="font-size:22px;line-height:1.3;margin:0 0 4px">Lees ook</h2>
-<div class="kaarten" style="margin-top:12px"><a class="kaart" href="https://tips.mijnbudgetkompas.nl/vaste-lasten-berekenen/"><span>🧮 Rekenhulp</span><strong>Vaste lasten berekenen: wat betaal je per maand?</strong></a><a class="kaart" href="https://tips.mijnbudgetkompas.nl/energie/"><span>⚡ Wonen</span><strong>Energiecontract vergelijken: zo betaal je niet te veel</strong></a><a class="kaart" href="https://tips.mijnbudgetkompas.nl/internet/"><span>📶 Wonen</span><strong>Internet en tv: zo betaal je niet te veel</strong></a></div>
+<div class="kaarten" style="margin-top:12px"><a class="kaart" href="https://tips.mijnbudgetkompas.nl/vaste-lasten-berekenen/"><span>🧮 Rekenhulp</span><strong>Vaste lasten berekenen: wat betaal je per maand?</strong></a><a class="kaart" href="https://tips.mijnbudgetkompas.nl/energie/"><span>⚡ Wonen</span><strong>Energiecontract loopt af: wat nu?</strong></a><a class="kaart" href="https://tips.mijnbudgetkompas.nl/internet/"><span>📶 Wonen</span><strong>Internet en tv: zo betaal je niet te veel</strong></a></div>
 <section class="app">
 <h2>Wat kosten jouw contracten per jaar?</h2>
 <p>Doe de gratis check. Je vult in wat je per maand betaalt voor bijvoorbeeld energie, internet en verzekeringen. Je ziet meteen het totaal per jaar en krijgt tips om te besparen.</p>
@@ -212,7 +213,7 @@ function reken(){
  var s=$('soort').value,n=N[s],e;
  if(metStart){var b=datum($('start').value);e=b?dag(maand(b,+$('duur').value),-1):null}else e=datum($('eind').value);
  $('uitkomst').hidden=!e;plan=null;if(!e)return;
- var verg=dag(e,-42),opz=maand(e,-1),l=$('lijn'),a;l.textContent='';
+ var w=s==='energie'?8:6,verg=dag(e,-7*w),opz=maand(e,-1),l=$('lijn'),a;l.textContent='';
  if(over(e)<0){
   var k=maand(new Date(),1);
   a=s==='krant'?'Je einddatum is voorbij. Je abonnement is waarschijnlijk verlengd. Zeg nu op, dan stopt het na de lopende periode.':'Je vaste looptijd is voorbij. Je kunt nu meestal elke dag opzeggen.';
@@ -222,7 +223,7 @@ function reken(){
  }else{
   var fase=over(verg)>0?0:over(opz)>=0?1:2;
   a=fase===0?'Je hebt nog tijd. Begin met vergelijken op '+tekst(verg)+'.':fase===1?'Nu is het moment. Vergelijk deze week en zeg uiterlijk '+tekst(opz)+' op.':'Doe het vandaag nog. Door de opzegtermijn kan je contract iets langer doorlopen dan je einddatum.';
-  if(fase<2)l.append(punt('Vergelijken vanaf',verg,'Zes weken vooraf.',fase===0),punt('Uiterlijk opzeggen of overstappen',opz,'Een maand vooraf. Kijk in je voorwaarden of het korter mag.',fase>0));
+  if(fase<2)l.append(punt('Vergelijken vanaf',verg,(w===8?'Acht':'Zes')+' weken vooraf.',fase===0),punt('Uiterlijk opzeggen of overstappen',opz,'Een maand vooraf. Kijk in je voorwaarden of het korter mag.',fase>0));
   l.append(punt('Einddatum',e,''));
   if(fase===2)l.append(punt('Zeg je vandaag op, dan stopt het uiterlijk',maand(new Date(),1),'Bij maximaal 1 maand opzegtermijn. Kijk in je voorwaarden of het korter mag.',true));
   $('agenda').hidden=fase===2;plan={s:n[0],e:e,verg:verg,opz:opz,fase:fase};
