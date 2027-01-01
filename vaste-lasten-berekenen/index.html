@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vaste lasten berekenen: gratis rekenhulp per maand en jaar | Mijnbudgetkompas</title>
+<meta name="description" content="Bereken wat je per maand en per jaar kwijt bent aan vaste lasten, en wat je overhoudt. Gratis, zonder account. Met overzicht, voorbeelden en tips.">
+<link rel="canonical" href="https://tips.mijnbudgetkompas.nl/vaste-lasten-berekenen/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vaste lasten berekenen: gratis rekenhulp per maand en jaar | Mijnbudgetkompas">
+<meta property="og:description" content="Bereken wat je per maand en per jaar kwijt bent aan vaste lasten, en wat je overhoudt. Gratis, zonder account. Met overzicht, voorbeelden en tips.">
+<meta property="og:url" content="https://tips.mijnbudgetkompas.nl/vaste-lasten-berekenen/">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="Mijnbudgetkompas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--inkt:#0F3B3A;--inkt2:#1d5452;--zacht:#4F6664;--lijn:#D5DDD9;--bg:#F3F5F3;--wit:#fff;--goud:#D9A441;--goudzacht:#FBF3E2;--groen:#2f8f6f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--inkt);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--inkt2)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.top{background:var(--inkt);color:#fff}
+header.top .wrap{max-width:1040px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:17px}
+.logo svg{flex:none}
+.knop{display:inline-block;background:var(--goud);color:var(--inkt);font-weight:700;text-decoration:none;padding:10px 18px;border-radius:10px;white-space:nowrap}
+.knop:hover{filter:brightness(.95)}
+.knop.licht{background:#fff}
+nav.kruimel{font-size:14px;color:var(--zacht);margin:28px 0 8px}
+nav.kruimel a{color:var(--zacht)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}
+.intro{font-size:19px;color:var(--zacht);margin:0 0 12px}
+.meta{font-size:14px;color:var(--zacht);margin-bottom:24px}
+.deadline{background:var(--goudzacht);border:1px solid var(--goud);border-radius:12px;padding:12px 16px;font-weight:600;margin:0 0 24px}
+.partner{background:var(--wit);border:1px solid var(--lijn);border-radius:16px;padding:20px;margin:0 0 28px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between}
+.partner p{margin:0;font-weight:600;flex:1 1 260px}
+.partner small{display:block;font-weight:400;color:var(--zacht);margin-top:4px;font-size:13px}
+article{background:var(--wit);border-radius:20px;padding:clamp(20px,4vw,40px);margin-bottom:28px}
+article h2{font-size:22px;line-height:1.3;margin:32px 0 8px;letter-spacing:-.01em}
+article p{margin:0 0 14px}
+.tabel{overflow-x:auto;margin:8px 0 20px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--lijn)}
+th{background:var(--bg);font-weight:600}
+td:not(:first-child),th:not(:first-child){text-align:right}
+tr:last-child td{border-bottom:0}
+.partnerlink{font-weight:700}
+.actie{background:var(--inkt);color:#fff;border-radius:14px;padding:18px 20px;margin-top:28px}
+.actie strong{display:block;color:var(--goud);margin-bottom:4px}
+.actie p{margin:0}
+.app{background:var(--inkt);color:#fff;border-radius:20px;padding:clamp(22px,4vw,36px);margin-bottom:28px}
+.app h2{margin:0 0 8px;font-size:24px}
+.app p{margin:0 0 18px;color:#d6e3e0}
+.app ul{margin:0 0 20px;padding-left:20px;color:#d6e3e0}
+.uitleg{font-size:13px;color:var(--zacht);margin:0 0 40px}
+.kaarten{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:24px 0 40px}
+.kaart{background:var(--wit);border:1px solid var(--lijn);border-radius:16px;padding:18px;text-decoration:none;color:var(--inkt);display:flex;flex-direction:column;gap:6px}
+.kaart:hover{border-color:var(--goud)}
+.kaart span{font-size:13px;color:var(--zacht)}
+.kaart strong{font-size:17px;line-height:1.35}
+footer{background:var(--inkt);color:#c9d8d5;font-size:14px;padding:28px 0}
+footer .wrap{max-width:1040px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer a{color:#fff}
+.knop .kort{display:none}
+@media (max-width:520px){.knop .lang{display:none}.knop .kort{display:inline}.logo{font-size:15px}}
+
+[hidden]{display:none!important}
+.reken{background:var(--wit);border:1px solid var(--lijn);border-radius:20px;padding:clamp(18px,4vw,32px);margin:0 0 28px}
+.reken h2{font-size:22px;line-height:1.3;margin:0 0 4px}
+.reken>p{margin:0 0 8px;color:var(--zacht);font-size:15px}
+.reken fieldset{border:0;padding:0;margin:20px 0 0;min-width:0}
+.reken legend{font-weight:700;padding:0;margin-bottom:2px}
+.rij{display:grid;grid-template-columns:minmax(0,1fr) 130px 132px;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--lijn)}
+.rij label{font-weight:600;line-height:1.35}
+.rij label small{display:block;font-weight:400;font-size:13px;color:var(--zacht)}
+.bedrag{position:relative}
+.bedrag span{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--zacht)}
+.rij input,.rij select{width:100%;height:46px;font:inherit;font-size:16px;color:var(--inkt);background:#fff;border:1px solid #8FA19E;border-radius:10px}
+.rij input{padding:0 10px 0 30px;font-variant-numeric:tabular-nums}
+.rij select{padding:0 6px}
+.rij input:focus-visible,.rij select:focus-visible,.knop:focus-visible,summary:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
+.stand{position:sticky;bottom:0;margin:18px calc(-1*clamp(18px,4vw,32px)) 0;padding:12px clamp(18px,4vw,32px);background:var(--goudzacht);border-block:1px solid var(--goud);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px;font-weight:600}
+.stand b{font-size:22px;font-variant-numeric:tabular-nums}
+.uitkomst{margin-top:22px}
+.uitkomst dl{margin:0;display:grid;gap:0}
+.uitkomst dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--lijn)}
+.uitkomst dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.balk{height:12px;border-radius:6px;background:var(--lijn);overflow:hidden;margin:16px 0 6px}
+.balk i{display:block;height:100%;background:var(--groen);width:0}
+.uitkomst h3{font-size:18px;margin:22px 0 4px}
+.uitkomst ol{margin:0 0 18px;padding-left:22px}
+.uitkomst li{padding:4px 0}
+.leeg{color:var(--zacht);margin:20px 0 0}
+details{border-top:1px solid var(--lijn);padding:12px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:8px 0 0!important}
+td:not(:first-child){white-space:nowrap}
+.rij input,.rij select{scroll-margin-block:90px}
+@media (max-width:380px){header.top .wrap{gap:8px;padding-inline:14px}.logo{font-size:14px;gap:7px}header .knop{padding:9px 12px;font-size:15px}th,td{padding:10px 7px;font-size:15px}}
+@media (max-width:560px){.rij{grid-template-columns:minmax(0,1fr) 132px;gap:6px 10px}.rij label{grid-column:1/-1}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Vaste lasten berekenen", "description": "Bereken wat je per maand en per jaar kwijt bent aan vaste lasten, en wat je overhoudt. Gratis, zonder account. Met overzicht, voorbeelden en tips.", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "inLanguage": "nl-NL", "mainEntityOfPage": "https://tips.mijnbudgetkompas.nl/vaste-lasten-berekenen/", "author": {"@type": "Organization", "name": "Mijnbudgetkompas", "url": "https://mijnbudgetkompas.nl"}, "publisher": {"@type": "Organization", "name": "Mijnbudgetkompas", "url": "https://mijnbudgetkompas.nl"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Bespaartips", "item": "https://tips.mijnbudgetkompas.nl/"}, {"@type": "ListItem", "position": 2, "name": "Vaste lasten berekenen", "item": "https://tips.mijnbudgetkompas.nl/vaste-lasten-berekenen/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Zijn boodschappen vaste lasten?", "acceptedAnswer": {"@type": "Answer", "text": "Meestal niet. Je koopt ze wel elke week, maar het bedrag wisselt en je kunt het zelf bijsturen. Zet boodschappen daarom apart in je budget."}}, {"@type": "Question", "name": "Hoe reken ik een jaarbedrag om naar een bedrag per maand?", "acceptedAnswer": {"@type": "Answer", "text": "Deel het jaarbedrag door 12. Een kwartaalbedrag deel je door 3. Betaal of ontvang je iets per 4 weken, doe het bedrag dan keer 13 en deel het door 12."}}, {"@type": "Question", "name": "Hoort een lening bij de vaste lasten?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Je betaalt elke maand een vast bedrag terug, dus dat geld kun je niet aan iets anders uitgeven."}}, {"@type": "Question", "name": "Hoe vaak moet ik mijn vaste lasten opnieuw berekenen?", "acceptedAnswer": {"@type": "Answer", "text": "Minstens één keer per jaar, bijvoorbeeld in januari. Veel prijzen veranderen dan. Doe het ook als je verhuist, gaat samenwonen of een ander inkomen krijgt."}}, {"@type": "Question", "name": "Wat als mijn vaste lasten hoger zijn dan mijn inkomen?", "acceptedAnswer": {"@type": "Answer", "text": "Wacht dan niet af. Bel de bedrijven waar je niet op tijd kunt betalen en vraag om een betalingsregeling. Je gemeente kan je helpen als je schulden hebt of dreigt te krijgen."}}]}]}</script>
+<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+" (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset identify".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);posthog.init("phc_DcNyZpF9KhqtGFDRPQHjgkz9V9pN7pHK5JWYvxBDiYBo",{api_host:"https://eu.i.posthog.com",cookieless_mode:"always",person_profiles:"identified_only",autocapture:false,capture_pageview:true,capture_pageleave:true,disable_session_recording:true,advanced_disable_flags:true});document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var pg=location.pathname;if((a.rel||"").indexOf("sponsored")>-1){posthog.capture("partner_klik",{pagina:pg,partner:a.textContent.trim()},{transport:"sendBeacon"})}else if(a.dataset.cta){posthog.capture("proef_klik",{pagina:pg,plek:a.dataset.cta},{transport:"sendBeacon"})}});</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="https://tips.mijnbudgetkompas.nl/"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="2"/><path d="M20.5 11.5 17.6 17.6 11.5 20.5 14.4 14.4z" fill="#D9A441"/><circle cx="16" cy="16" r="1.6" fill="#fff"/></svg><span>Mijnbudgetkompas</span></a>
+<a class="knop" href="https://mijnbudgetkompas.nl/?utm_source=tips&amp;utm_medium=seo&amp;utm_campaign=vaste-lasten-berekenen" data-cta="header"><span class="lang">Doe de gratis check</span><span class="kort">Gratis check</span></a>
+</div></header>
+<main class="wrap">
+<nav class="kruimel"><a href="https://tips.mijnbudgetkompas.nl/">Bespaartips</a> › Vaste lasten berekenen</nav>
+<h1>Vaste lasten berekenen</h1>
+<p class="intro">Vul in wat je betaalt, per maand, kwartaal of jaar. Je ziet meteen je vaste lasten per maand en wat je overhoudt.</p>
+<div class="meta">Bijgewerkt op 1 januari 2027 · Gratis en zonder account</div>
+<form class="reken" id="reken" autocomplete="off">
+<h2>Jouw vaste lasten</h2>
+<p>Laat leeg wat je niet hebt. We slaan je bedragen niet op.</p>
+<fieldset><legend>Inkomen</legend><div class="rij"><label for="v-inkomen">Netto inkomen<small>Van iedereen in huis samen, met toeslagen</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-inkomen" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-inkomen" aria-label="Netto inkomen: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div></fieldset><fieldset><legend>Wonen</legend><div class="rij"><label for="v-huur">Huur of hypotheek</label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-huur" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-huur" aria-label="Huur of hypotheek: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-vve">Servicekosten of VvE</label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-vve" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-vve" aria-label="Servicekosten of VvE: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-gemeente">Gemeente en waterschap<small>Zoals afval, riool en ozb</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-gemeente" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-gemeente" aria-label="Gemeente en waterschap: hoe vaak"><option value="maand">per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar" selected>per jaar</option></select></div></fieldset><fieldset><legend>Energie en water</legend><div class="rij"><label for="v-energie">Energie<small>Stroom en gas</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-energie" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-energie" aria-label="Energie: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-water">Water</label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-water" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-water" aria-label="Water: hoe vaak"><option value="maand">per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal" selected>per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div></fieldset><fieldset><legend>Internet en telefoon</legend><div class="rij"><label for="v-internet">Internet en tv</label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-internet" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-internet" aria-label="Internet en tv: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-mobiel">Mobiel<small>Alle abonnementen samen</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-mobiel" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-mobiel" aria-label="Mobiel: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div></fieldset><fieldset><legend>Verzekeringen</legend><div class="rij"><label for="v-zorg">Zorgverzekering<small>Van iedereen in huis samen</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-zorg" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-zorg" aria-label="Zorgverzekering: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-verz">Andere verzekeringen<small>Zoals inboedel, aansprakelijkheid en uitvaart</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-verz" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-verz" aria-label="Andere verzekeringen: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div></fieldset><fieldset><legend>Vervoer</legend><div class="rij"><label for="v-auto">Auto<small>Verzekering, wegenbelasting en pechhulp</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-auto" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-auto" aria-label="Auto: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-ov">Ov-abonnement</label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-ov" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-ov" aria-label="Ov-abonnement: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div></fieldset><fieldset><legend>Overig</legend><div class="rij"><label for="v-abo">Abonnementen<small>Zoals streaming, sport en krant</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-abo" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-abo" aria-label="Abonnementen: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-kind">Kinderopvang en school</label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-kind" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-kind" aria-label="Kinderopvang en school: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div><div class="rij"><label for="v-lening">Leningen en afbetalingen<small>Wat je elke maand terugbetaalt</small></label><div class="bedrag"><span aria-hidden="true">€</span><input id="v-lening" inputmode="decimal" autocomplete="off" placeholder="0"></div><select id="t-lening" aria-label="Leningen en afbetalingen: hoe vaak"><option value="maand" selected>per maand</option><option value="4weken">per 4 weken</option><option value="kwartaal">per kwartaal</option><option value="halfjaar">per half jaar</option><option value="jaar">per jaar</option></select></div></fieldset>
+<div class="stand" aria-live="polite"><span>Vaste lasten per maand</span><b id="stand">€ 0</b></div>
+<p class="leeg" id="leeg">Vul je eerste bedrag in, dan verschijnt hier je overzicht.</p>
+<div class="uitkomst" id="uitkomst" hidden>
+<dl><div><dt>Vaste lasten per maand</dt><dd id="u-maand"></dd></div><div><dt>Vaste lasten per jaar</dt><dd id="u-jaar"></dd></div><div id="r-over"><dt id="u-overtekst"></dt><dd id="u-over"></dd></div></dl>
+<div id="deel"><div class="balk" aria-hidden="true"><i id="balk"></i></div><p id="u-deel" style="margin:0"></p></div>
+<p class="leeg" id="geenink" style="margin-top:12px">Vul ook je inkomen in, dan zie je wat je overhoudt.</p>
+<h3>Hier gaat het meeste geld heen</h3>
+<ol id="top"></ol>
+<p style="margin:0 0 12px">Wil je een mail krijgen voordat een contract afloopt? Dat kan gratis bij onze check.</p>
+<a class="knop" href="https://mijnbudgetkompas.nl/?utm_source=tips&amp;utm_medium=seo&amp;utm_campaign=vaste-lasten-berekenen&amp;utm_content=rekenhulp" data-cta="rekenhulp">Doe de gratis check</a>
+</div>
+</form>
+<article>
+<h2 style="margin-top:0">Wat zijn vaste lasten?</h2>
+<p>Vaste lasten zijn kosten die steeds terugkomen en waar je meestal aan vastzit. Denk aan huur of hypotheek, energie, verzekeringen, internet, belastingen en abonnementen. Boodschappen en kleding horen er meestal niet bij, want die bedragen kun je zelf bijsturen.</p>
+<h2>Zo bereken je je vaste lasten</h2>
+<p><strong>1. Open je bankapp en kijk een heel jaar terug.</strong> Zo vind je ook de rekeningen die maar één keer per jaar komen, zoals de gemeentelijke belastingen.</p>
+<p><strong>2. Reken alles om naar een bedrag per maand.</strong> Hierboven gaat dat vanzelf. Doe je het zelf, gebruik dan deze tabel.</p>
+<div class="tabel"><table>
+<thead><tr><th>Je betaalt</th><th>Zo reken je</th><th>Per maand</th></tr></thead>
+<tbody>
+<tr><td>€ 600 per jaar</td><td>600 : 12</td><td>€ 50</td></tr>
+<tr><td>€ 60 per kwartaal</td><td>60 : 3</td><td>€ 20</td></tr>
+<tr><td>€ 120 per 4 weken</td><td>120 x 13 : 12</td><td>€ 130</td></tr>
+</tbody></table></div>
+<p><strong>3. Tel de bedragen op en trek ze af van je inkomen.</strong> Wat overblijft, is voor boodschappen, kleding, leuke dingen en sparen.</p>
+<p><strong>4. Schrijf bij elk contract de einddatum op.</strong> Dan weet je wanneer je kunt overstappen of opzeggen.</p>
+<h2>Wat zijn gemiddelde vaste lasten?</h2>
+<p>Dat verschilt sterk per huis en per gezin. Huur of hypotheek maakt het grootste verschil. Voor twee posten zijn er goede landelijke cijfers:</p>
+<div class="tabel"><table>
+<thead><tr><th>Gemiddeld in Nederland</th><th>Per maand</th><th>Per jaar</th></tr></thead>
+<tbody>
+<tr><td>Energie, per huishouden</td><td>€ 166</td><td>€ 1.993</td></tr>
+<tr><td>Basisverzekering, per volwassene</td><td>€ 170</td><td>€ 2.038</td></tr>
+</tbody></table></div>
+<p><em>Bronnen: <a href="https://www.cbs.nl/nl-nl/nieuws/2026/09/energierekening-gemiddeld-iets-lager" rel="noopener">CBS</a> (stroom en gas, prijzen van januari 2026) en <a href="https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering" rel="noopener">Rijksoverheid</a> (premie 2027). Bedragen per maand zijn afgerond.</em></p>
+<h2>Welk deel van je inkomen mag naar vaste lasten gaan?</h2>
+<p>Je leest vaak dat het maximaal de helft van je inkomen mag zijn. Zie dat als vuistregel en niet als harde grens. Met een laag inkomen of een hoge huur zit je er al snel boven. Belangrijker is of je genoeg overhoudt voor boodschappen, kleding en onverwachte kosten.</p>
+<h2>Zo verlaag je je vaste lasten</h2>
+<p>Begin met contracten die je zelf kunt veranderen:</p>
+<ul>
+<li><a href="https://tips.mijnbudgetkompas.nl/energie/">Energie</a>: kijk of je contract vast of variabel is en vergelijk op je eigen verbruik.</li>
+<li><a href="https://tips.mijnbudgetkompas.nl/internet/">Internet en tv</a>: is je actieprijs voorbij? Vraag om een nieuw aanbod of vergelijk.</li>
+<li><a href="https://tips.mijnbudgetkompas.nl/sim-only/">Mobiel</a>: is je toestel afbetaald? Dan is sim-only vaak goedkoper.</li>
+<li><a href="https://tips.mijnbudgetkompas.nl/autoverzekering/">Autoverzekering</a>: kijk of je dekking nog past bij de leeftijd van je auto.</li>
+<li>Abonnementen: zeg op wat je de afgelopen maand niet hebt gebruikt.</li>
+</ul>
+<h2>Veelgestelde vragen</h2>
+<details><summary>Zijn boodschappen vaste lasten?</summary><p>Meestal niet. Je koopt ze wel elke week, maar het bedrag wisselt en je kunt het zelf bijsturen. Zet boodschappen daarom apart in je budget.</p></details><details><summary>Hoe reken ik een jaarbedrag om naar een bedrag per maand?</summary><p>Deel het jaarbedrag door 12. Een kwartaalbedrag deel je door 3. Betaal of ontvang je iets per 4 weken, doe het bedrag dan keer 13 en deel het door 12.</p></details><details><summary>Hoort een lening bij de vaste lasten?</summary><p>Ja. Je betaalt elke maand een vast bedrag terug, dus dat geld kun je niet aan iets anders uitgeven.</p></details><details><summary>Hoe vaak moet ik mijn vaste lasten opnieuw berekenen?</summary><p>Minstens één keer per jaar, bijvoorbeeld in januari. Veel prijzen veranderen dan. Doe het ook als je verhuist, gaat samenwonen of een ander inkomen krijgt.</p></details><details><summary>Wat als mijn vaste lasten hoger zijn dan mijn inkomen?</summary><p>Wacht dan niet af. Bel de bedrijven waar je niet op tijd kunt betalen en vraag om een betalingsregeling. Je gemeente kan je helpen als je schulden hebt of dreigt te krijgen.</p></details>
+<div class="actie"><strong>Begin vandaag</strong><p>Zoek in je bankapp naar één rekening die maar één keer per jaar komt en zet die in het overzicht hierboven.</p></div>
+</article>
+<section class="app">
+<h2>Wat kosten jouw contracten per jaar?</h2>
+<p>Doe de gratis check. Je vult in wat je per maand betaalt voor bijvoorbeeld energie, internet en verzekeringen. Je ziet meteen het totaal per jaar en krijgt tips om te besparen.</p>
+<ul><li>Gratis en zonder account</li><li>Krijg een mail 6 weken voordat een contract afloopt</li></ul>
+<a class="knop" href="https://mijnbudgetkompas.nl/?utm_source=tips&amp;utm_medium=seo&amp;utm_campaign=vaste-lasten-berekenen&amp;utm_content=onderaan" data-cta="artikel">Doe de gratis check</a>
+<p class="prijs" style="margin:18px 0 0">Wil je al je contracten, uitgaven en schulden bijhouden? Dat kan in Mijnbudgetkompas voor € 19,99 per jaar of € 2,49 per maand. Verlengt vanzelf, opzeggen kan altijd.</p>
+</section>
+<p class="uitleg">Mijnbudgetkompas geeft algemene bespaartips en geen persoonlijk financieel advies. Op onze tippagina's staan ook partnerlinks. Sluit je via zo'n link iets af, dan krijgen wij een kleine vergoeding.</p>
+</main>
+<footer><div class="wrap">
+<div>© 2027 Mijnbudgetkompas · een handelsnaam van NM Interim Management</div>
+<div><a href="https://mijnbudgetkompas.nl/">App</a> · <a href="https://tips.mijnbudgetkompas.nl/">Alle bespaartips</a> · <a href="https://mijnbudgetkompas.nl/privacyverklaring">Privacy</a></div>
+</div></footer>
+<script>(function(){
+var F={maand:1,'4weken':13/12,kwartaal:1/3,halfjaar:1/6,jaar:1/12};
+var N={huur:['Huur of hypotheek'],vve:['Servicekosten of VvE'],gemeente:['Gemeente en waterschap'],energie:['Energie','/energie/'],water:['Water'],internet:['Internet en tv','/internet/'],mobiel:['Mobiel','/sim-only/'],zorg:['Zorgverzekering','/zorgverzekering/'],verz:['Andere verzekeringen','/inboedelverzekering/'],auto:['Auto','/autoverzekering/'],ov:['Ov-abonnement'],abo:['Abonnementen'],kind:['Kinderopvang en school'],lening:['Leningen en afbetalingen']};
+var $=function(i){return document.getElementById(i)},begonnen=false;
+function euro(n){return new Intl.NumberFormat('nl-NL',{style:'currency',currency:'EUR',maximumFractionDigits:0,minimumFractionDigits:0}).format(Math.round(n)||0)}
+function getal(s){s=String(s).replace(/[€\s]/g,'');if(s.indexOf(',')>-1)s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');var n=parseFloat(s);return n>0&&n<1000000?n:0}
+function mnd(i){return getal($('v-'+i).value)*F[$('t-'+i).value]}
+function reken(){
+ var l=Object.keys(N).map(function(i){return{i:i,m:mnd(i)}}).filter(function(x){return x.m>0}),t=l.reduce(function(a,x){return a+x.m},0),ink=mnd('inkomen');
+ $('stand').textContent=euro(t);$('leeg').hidden=t>0;$('uitkomst').hidden=!(t>0);if(!(t>0))return;
+ $('u-maand').textContent=euro(t);$('u-jaar').textContent=euro(t*12);
+ var heeft=ink>0;$('r-over').hidden=$('deel').hidden=!heeft;$('geenink').hidden=heeft;
+ if(heeft){var o=ink-t,p=Math.round(t/ink*100);$('u-overtekst').textContent=o<0?'Je komt per maand tekort':'Dit houd je per maand over';$('u-over').textContent=euro(Math.abs(o));$('balk').style.width=Math.min(p,100)+'%';$('u-deel').textContent='Je vaste lasten zijn '+p+'% van je inkomen.'}
+ l.sort(function(a,b){return b.m-a.m});var ol=$('top');ol.textContent='';
+ l.slice(0,3).forEach(function(x){var li=document.createElement('li');li.textContent=N[x.i][0]+': '+euro(x.m*12)+' per jaar';if(N[x.i][1]){li.appendChild(document.createTextNode(' · '));var a=document.createElement('a');a.href='https://tips.mijnbudgetkompas.nl'+N[x.i][1];a.textContent='bekijk de tips';li.appendChild(a)}ol.appendChild(li)});
+}
+$('reken').addEventListener('input',function(){if(!begonnen){begonnen=true;if(window.posthog&&posthog.capture)posthog.capture('rekenhulp_gestart',{pagina:location.pathname})}reken()});
+$('reken').addEventListener('submit',function(e){e.preventDefault()});
+reken();
+})();</script>
+</body>
+</html>
